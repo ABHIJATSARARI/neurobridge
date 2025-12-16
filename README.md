@@ -393,8 +393,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 <div align="center">
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-4CAF50?style=for-the-badge)](https://yourdeploymenturl.com)
-[![Documentation](https://img.shields.io/badge/📚_Docs-Read_More-2196F3?style=for-the-badge)](https://yourdocs.com)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-4CAF50?style=for-the-badge)](https://abhijatsarari.github.io/neurobridge/)
 [![API Reference](https://img.shields.io/badge/🔌_API-Reference-FF9800?style=for-the-badge)](https://ai.google.dev/gemini-api/docs)
 
 ### Learn More About Neurodiversity
@@ -418,6 +417,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-Made with ☕ and 🧠 by passionate developers who believe technology should empower, not exclude.
+**Developed by [Abhijat Sarari](https://github.com/ABHIJATSARARI)**
+
+*Building technology that empowers, not excludes.*
 
 </div>
