@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Brain icon -->
+  <circle cx="50" cy="50" r="45" fill="url(#grad)"/>
+  
+  <!-- Brain details -->
+  <path d="M 30 40 Q 35 30 40 35 Q 45 40 50 35 Q 55 40 60 35 Q 65 30 70 40" 
+        stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <path d="M 30 55 Q 35 65 40 60 Q 45 55 50 60 Q 55 55 60 60 Q 65 65 70 55" 
+        stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Central connection -->
+  <line x1="50" y1="35" x2="50" y2="60" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Bridge element -->
+  <circle cx="50" cy="47" r="5" fill="white"/>
+</svg>

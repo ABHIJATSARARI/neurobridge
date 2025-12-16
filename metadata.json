@@ -1,0 +1,8 @@
+{
+  "name": "NeuroBridge",
+  "description": "A multimodal AI learning adapter tailored for neurodiverse students, converting standard lessons into accessible formats like visual mind maps, gamified audio, and simplified text.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
