@@ -10,8 +10,12 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Powered by Gemini AI](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 **Transform any educational content into personalized, accessible lessons for neurodivergent learners.**
+
+[![🌐 Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Try_Now-4CAF50?style=for-the-badge)](https://abhijatsarari.github.io/neurobridge/)
+[![🎥 Watch Demo](https://img.shields.io/badge/🎥_YouTube-Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/5-f0zznVYTs)
 
 [✨ Features](#-features) • [🚀 Quick Start](#-quick-start) • [🎯 How It Works](#-how-it-works) • [🛠️ Tech Stack](#️-tech-stack)
 
